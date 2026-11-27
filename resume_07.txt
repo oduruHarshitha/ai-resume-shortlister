@@ -1,0 +1,16 @@
+Mia Khan
+mia.khan85@example.com | +91 81999 28740 | Chennai
+
+SUMMARY
+Backend Developer with 9 years of experience in AWS, Django, Docker.
+
+EXPERIENCE
+Junior Backend Developer - Crestline Solutions, 2017 - 2026
+- Delivered e-commerce solutions using Fastapi and Django.
+- Improved reliability and delivery speed with Fastapi.
+
+EDUCATION
+B.Sc in Statistics, Lakeview University, 2016
+
+SKILLS
+Amazon Web Services | Django | Docker | Fastapi | Flask | Postgres | Python | Redis | Rest Apis | SQL

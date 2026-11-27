@@ -1,0 +1,24 @@
+Mateo Novak
+mateo.novak46@example.com | +91 99415 70052 | Pune
+
+Summary
+Language AI Engineer with 3 years of experience in BERT, Data Warehouse, Deep Learning.
+
+Work Experience
+Language AI Engineer - Orchid Networks, 2025 - 2026
+- Delivered insurance solutions using Restful Apis and Rest Api.
+- Improved reliability and delivery speed with BERT.
+
+Language AI Engineer - Orchid Networks, 2024 - 2025
+- Delivered insurance solutions using Deep Learning and Deep Learning.
+- Improved reliability and delivery speed with BERT.
+
+Junior Language AI Engineer - Crestline Solutions, 2023 - 2024
+- Delivered insurance solutions using Rest Api and Restful Apis.
+- Improved reliability and delivery speed with BERT.
+
+Education
+B.Tech in Information Technology, State Institute of Technology, 2022
+
+Technical Skills
+BERT; Data Warehousing; Deep Learning; Fastapi; GIT; NLP; Python; Pytorch; Rest Apis

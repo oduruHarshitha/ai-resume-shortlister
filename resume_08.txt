@@ -1,0 +1,21 @@
+Meera Pillai
+meera.pillai10@example.com | +91 78812 12206 | Delhi
+
+Summary
+Frontend Developer with 2 years of experience in Angular, CSS3, Graphql.
+
+Work Experience
+Frontend Developer - Crestline Solutions, 2025 - Present
+- Delivered banking solutions using SQL and Reactjs.
+- Improved reliability and delivery speed with Angular.
+
+Junior Frontend Developer - BlueOrbit Technologies, 2024 - 2025
+- Delivered banking solutions using Terraform and Html5.
+- Improved reliability and delivery speed with Rest Api.
+
+Education
+M.Sc in Computer Science, State Institute of Technology, 2024
+Bachelor of Engineering in Computer Science, Greenfield University, 2022
+
+Technical Skills
+Angular, CSS3, Graphql, Html5, Javascript, Numpy, React, Rest Apis, SQL, Terraform, Typescript, Unit Testing

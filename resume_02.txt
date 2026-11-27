@@ -1,0 +1,16 @@
+Sofia Martin
+sofia.martin58@example.com | +91 79325 60566 | Bengaluru
+
+Summary
+Data Scientist with 6 years of experience in Data Visualisation, Deep Learning, GIT.
+
+Work Experience
+Junior Data Scientist - Nimbus Systems, 2020 - 2026
+- Delivered telecom solutions using Pandas and GIT.
+- Improved reliability and delivery speed with ML.
+
+Education
+Bachelor of Science in Information Technology, Lakeview University, 2020
+
+Technical Skills
+Data Visualisation, Deep Learning, GIT, ML, Numpy, Pandas, Python, SQL, Tableau

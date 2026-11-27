@@ -1,0 +1,20 @@
+Rahul Patel
+rahul.patel89@example.com | +91 98154 77566 | Pune
+
+SUMMARY
+Data Scientist passionate about retail products. Skilled in Data Visualization, Deep Learning, Hadoop.
+
+EXPERIENCE
+Data Scientist - Brightpath Consulting, 2025 - 2026
+- Delivered retail solutions using Data Visualization and Machine Learning.
+- Improved reliability and delivery speed with Hadoop.
+
+Junior Data Scientist - Helix Infotech, 2022 - 2025
+- Delivered retail solutions using Tableau and Pytorch.
+- Improved reliability and delivery speed with Deep Learning.
+
+EDUCATION
+B.Tech in Electronics Engineering, State Institute of Technology, 2022
+
+SKILLS
+Data Visualisation, Deep Learning, Hadoop, ML, Pandas, Python, Pytorch, Scikit-Learn, Tableau, Tensorflow

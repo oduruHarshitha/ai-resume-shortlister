@@ -1,0 +1,24 @@
+Omar Patel
+omar.patel38@example.com | +91 83734 28907 | Mumbai
+
+Summary
+Data Scientist with 11 years of experience in Data Visualisation, Deep Learning, ML.
+
+Work Experience
+Data Scientist - Northwind Digital, 2024 - 2026
+- Delivered banking solutions using Sklearn and SQL.
+- Improved reliability and delivery speed with Natural Language Processing.
+
+Data Scientist - Lumen Works, 2020 - 2024
+- Delivered banking solutions using SQL and Data Visualisation.
+- Improved reliability and delivery speed with Pyspark.
+
+Junior Data Scientist - Silverpine Software, 2015 - 2020
+- Delivered banking solutions using Statistics and Machine Learning.
+- Improved reliability and delivery speed with Deep Learning.
+
+Education
+Diploma in Information Technology, Northern Technical University, 2015
+
+Technical Skills
+Data Visualisation, Deep Learning, ML, Natural Language Processing, Numpy, Pandas, Python, Scikit Learn, Spark, SQL, Statistical Modeling, Tableau

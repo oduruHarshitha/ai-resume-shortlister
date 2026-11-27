@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Generated data and trained models (recreate with the commands in the README)
+data/pairs.csv
+models/
+
+# Real resumes contain personal data - never commit them
+private/
+resumes_private/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

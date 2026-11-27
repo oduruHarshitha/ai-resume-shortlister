@@ -1,0 +1,16 @@
+Emma Varma
+emma.varma19@example.com | +91 92612 81194 | Hyderabad
+
+Summary
+Business Analyst passionate about retail products. Skilled in Data Analytics, ETL, Ms Excel.
+
+Work Experience
+Intern - Orchid Networks
+- Built a retail project using Mysql.
+
+Education
+Ph.D. in Electronics Engineering, Riverbend College of Engineering, 2025
+Bachelor of Engineering in Electronics Engineering, Northern Technical University, 2023
+
+Technical Skills
+Data Analysis, ETL, Ms Excel, Kafka, Mysql, Powerbi, SQL, Statistics, Tableau

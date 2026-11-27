@@ -1,0 +1,20 @@
+Lakshmi Iyer
+lakshmi.iyer17@example.com | +91 70467 19269 | Pune
+
+SUMMARY
+DevOps Engineer with 6 years of experience in Amazon Web Services, BASH, CICD.
+
+EXPERIENCE
+DevOps Engineer - Nimbus Systems, 2022 - Present
+- Delivered e-commerce solutions using CICD and CICD.
+- Improved reliability and delivery speed with Jenkins.
+
+Junior DevOps Engineer - Tidewater Analytics, 2020 - 2022
+- Delivered e-commerce solutions using Amazon Web Services and Shell Scripting.
+- Improved reliability and delivery speed with Google Cloud.
+
+EDUCATION
+Bachelor of Engineering in Electronics Engineering, State Institute of Technology, 2019
+
+SKILLS
+Amazon Web Services, Shell Scripting, Ci Cd, GCP, Jenkins, Linux, Mongodb, Nodejs, Terraform, Unit Testing

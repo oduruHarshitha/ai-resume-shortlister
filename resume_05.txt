@@ -1,0 +1,20 @@
+Vikram Smith
+vikram.smith80@example.com | +91 99501 89988 | Bengaluru
+
+Summary
+AI Engineer passionate about retail products. Skilled in AWS, Deep Learning, Docker.
+
+Work Experience
+AI Engineer - Brightpath Consulting, 2025 - 2026
+- Delivered retail solutions using Scikit Learn and Deep Learning.
+- Improved reliability and delivery speed with SQL.
+
+Junior AI Engineer - Brightpath Consulting, 2024 - 2025
+- Delivered retail solutions using Deep Learning and Deep Learning.
+- Improved reliability and delivery speed with Docker.
+
+Education
+Bachelor of Engineering in Information Technology, State Institute of Technology, 2024
+
+Technical Skills
+Amazon Web Services | Deep Learning | Docker | GIT | Machine Learning | Scikit Learn | SQL | Tensorflow | Hugging Face
