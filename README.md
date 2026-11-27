@@ -74,6 +74,26 @@ resumes = [parse_resume(extract_text(p)) for p in ["a.pdf", "b.docx"]]
 print(shortlister.rank(open("job.txt").read(), resumes, labels=["a", "b"]))
 ```
 
+## Output
+
+Running `streamlit run app.py` on the bundled sample job description (Data Scientist) and 9 sample resumes:
+
+**1. Input** - paste or upload a job description, add resumes, click *Rank candidates*
+
+![Input screen](screenshots/1_input.png)
+
+**2. Ranked result** - score chart (blue = shortlisted), table with matched skills, and an explanation per candidate
+
+![Ranking result](screenshots/2_ranking.png)
+
+The same output as files is in [`results/`](results):
+
+| File | Content |
+|---|---|
+| [`sample_ranking.csv`](results/sample_ranking.csv) | the ranking table shown above |
+| [`sample_structured_resumes.json`](results/sample_structured_resumes.json) | structured data (name, e-mail, skills, experience, education) parsed from each resume |
+| [`training_metrics.json`](results/training_metrics.json) | accuracy, precision, recall, F1, ROC-AUC and feature importances from training |
+
 ## Results - and what they do and don't mean
 
 The demo data is **synthetic**: resumes and job descriptions are generated, and the shortlist label comes from a hidden rule (skill coverage + experience + education + random noise). The numbers below therefore show that the pipeline works end to end; **they are not evidence of real-world hiring accuracy.** Measured with the commands above (seed 42):

@@ -1,0 +1,183 @@
+{
+  "resume_01 (Omar Patel)": {
+    "name": "Omar Patel",
+    "email": "omar.patel38@example.com",
+    "phone": "+91 83734 28907",
+    "skills": [
+      "data visualization",
+      "deep learning",
+      "machine learning",
+      "natural language processing",
+      "numpy",
+      "pandas",
+      "python",
+      "scikit-learn",
+      "spark",
+      "sql",
+      "statistics",
+      "tableau"
+    ],
+    "years_experience": 11.0,
+    "education_level": 1,
+    "education": "Diploma"
+  },
+  "resume_02 (Sofia Martin)": {
+    "name": "Sofia Martin",
+    "email": "sofia.martin58@example.com",
+    "phone": "+91 79325 60566",
+    "skills": [
+      "data visualization",
+      "deep learning",
+      "git",
+      "machine learning",
+      "numpy",
+      "pandas",
+      "python",
+      "sql",
+      "tableau"
+    ],
+    "years_experience": 6.0,
+    "education_level": 2,
+    "education": "Bachelor's"
+  },
+  "resume_03 (Rahul Patel)": {
+    "name": "Rahul Patel",
+    "email": "rahul.patel89@example.com",
+    "phone": "+91 98154 77566",
+    "skills": [
+      "data visualization",
+      "deep learning",
+      "hadoop",
+      "machine learning",
+      "pandas",
+      "python",
+      "pytorch",
+      "scikit-learn",
+      "tableau",
+      "tensorflow"
+    ],
+    "years_experience": 4.0,
+    "education_level": 2,
+    "education": "Bachelor's"
+  },
+  "resume_04 (Emma Varma)": {
+    "name": "Emma Varma",
+    "email": "emma.varma19@example.com",
+    "phone": "+91 92612 81194",
+    "skills": [
+      "data analysis",
+      "etl",
+      "excel",
+      "kafka",
+      "mysql",
+      "power bi",
+      "sql",
+      "statistics",
+      "tableau"
+    ],
+    "years_experience": 0.0,
+    "education_level": 4,
+    "education": "PhD"
+  },
+  "resume_05 (Vikram Smith)": {
+    "name": "Vikram Smith",
+    "email": "vikram.smith80@example.com",
+    "phone": "+91 99501 89988",
+    "skills": [
+      "aws",
+      "deep learning",
+      "docker",
+      "git",
+      "machine learning",
+      "scikit-learn",
+      "sql",
+      "tensorflow",
+      "transformers"
+    ],
+    "years_experience": 2.0,
+    "education_level": 2,
+    "education": "Bachelor's"
+  },
+  "resume_06 (Mateo Novak)": {
+    "name": "Mateo Novak",
+    "email": "mateo.novak46@example.com",
+    "phone": "+91 99415 70052",
+    "skills": [
+      "bert",
+      "data warehousing",
+      "deep learning",
+      "fastapi",
+      "git",
+      "natural language processing",
+      "python",
+      "pytorch",
+      "rest apis"
+    ],
+    "years_experience": 3.0,
+    "education_level": 2,
+    "education": "Bachelor's"
+  },
+  "resume_07 (Mia Khan)": {
+    "name": "Mia Khan",
+    "email": "mia.khan85@example.com",
+    "phone": "+91 81999 28740",
+    "skills": [
+      "aws",
+      "django",
+      "docker",
+      "fastapi",
+      "flask",
+      "postgresql",
+      "python",
+      "redis",
+      "rest apis",
+      "sql",
+      "statistics"
+    ],
+    "years_experience": 9.0,
+    "education_level": 2,
+    "education": "Bachelor's"
+  },
+  "resume_08 (Meera Pillai)": {
+    "name": "Meera Pillai",
+    "email": "meera.pillai10@example.com",
+    "phone": "+91 78812 12206",
+    "skills": [
+      "angular",
+      "css",
+      "graphql",
+      "html",
+      "javascript",
+      "numpy",
+      "react",
+      "rest apis",
+      "sql",
+      "terraform",
+      "typescript",
+      "unit testing"
+    ],
+    "years_experience": 2.0,
+    "education_level": 3,
+    "education": "Master's"
+  },
+  "resume_09 (Lakshmi Iyer)": {
+    "name": "Lakshmi Iyer",
+    "email": "lakshmi.iyer17@example.com",
+    "phone": "+91 70467 19269",
+    "skills": [
+      "aws",
+      "bash",
+      "ci/cd",
+      "gcp",
+      "jenkins",
+      "linux",
+      "mongodb",
+      "node.js",
+      "terraform",
+      "unit testing"
+    ],
+    "years_experience": 6.0,
+    "education_level": 2,
+    "education": "Bachelor's"
+  }
+}

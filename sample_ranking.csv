@@ -1,0 +1,10 @@
+rank,candidate,score,shortlisted,skill_match,tfidf_similarity,years_experience,education,matched_skills,missing_skills,email,phone
+1,resume_01 (Omar Patel),0.9240216080216082,True,1.0,0.2050053720731427,11.0,Diploma,"data visualization, numpy, pandas, python, scikit-learn, statistics",,omar.patel38@example.com,+91 83734 28907
+2,resume_02 (Sofia Martin),0.7642464153493567,True,0.6666666666666666,0.18725659769326392,6.0,Bachelor's,"data visualization, numpy, pandas, python","scikit-learn, statistics",sofia.martin58@example.com,+91 79325 60566
+3,resume_03 (Rahul Patel),0.5680150633680043,True,0.6666666666666666,0.1592172356764759,4.0,Bachelor's,"data visualization, pandas, python, scikit-learn","numpy, statistics",rahul.patel89@example.com,+91 98154 77566
+4,resume_07 (Mia Khan),0.22619997594997604,False,0.3333333333333333,0.01822737348733197,9.0,Bachelor's,"python, statistics","data visualization, numpy, pandas, scikit-learn",mia.khan85@example.com,+91 81999 28740
+5,resume_08 (Meera Pillai),0.017515873015873016,False,0.16666666666666666,0.03137272849170332,2.0,Master's,numpy,"data visualization, pandas, python, scikit-learn, statistics",meera.pillai10@example.com,+91 78812 12206
+6,resume_05 (Vikram Smith),0.0013333333333333335,False,0.16666666666666666,0.046930570202203606,2.0,Bachelor's,scikit-learn,"data visualization, numpy, pandas, python, statistics",vikram.smith80@example.com,+91 99501 89988
+7,resume_04 (Emma Varma),0.0,False,0.16666666666666666,0.02991546338177266,0.0,PhD,statistics,"data visualization, numpy, pandas, python, scikit-learn",emma.varma19@example.com,+91 92612 81194
+8,resume_06 (Mateo Novak),0.0,False,0.16666666666666666,0.022496145835745864,3.0,Bachelor's,python,"data visualization, numpy, pandas, scikit-learn, statistics",mateo.novak46@example.com,+91 99415 70052
+9,resume_09 (Lakshmi Iyer),0.0,False,0.0,0.004608659683918251,6.0,Bachelor's,,"data visualization, numpy, pandas, python, scikit-learn, statistics",lakshmi.iyer17@example.com,+91 70467 19269

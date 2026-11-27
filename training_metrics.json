@@ -1,0 +1,24 @@
+{
+  "n_train": 1600,
+  "n_test": 400,
+  "positive_rate": 0.2855,
+  "cv_accuracy": 0.8975,
+  "test_accuracy": 0.9,
+  "test_precision": 0.8303571428571429,
+  "test_recall": 0.8157894736842105,
+  "test_f1": 0.8230088495575221,
+  "test_roc_auc": 0.9675193227824808,
+  "rule_based_baseline_accuracy": 0.8,
+  "majority_class_baseline_accuracy": 0.7150000000000001,
+  "feature_importances": {
+    "tfidf_similarity": 0.10242569527942512,
+    "skill_coverage": 0.2969148405427092,
+    "skill_jaccard": 0.14724342928609954,
+    "matched_skills": 0.0877445721700916,
+    "resume_skills": 0.04711181896889494,
+    "experience_gap": 0.1761603097737701,
+    "experience_ok": 0.10757253399793398,
+    "education_gap": 0.023953459484646573,
+    "education_ok": 0.010873340496428975
+  }
+}
